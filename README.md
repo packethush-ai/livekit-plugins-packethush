@@ -47,7 +47,7 @@ With the caller alone it changes nothing measurable: 0.272 before, 0.273 after (
 uv add livekit-plugins-packethush
 ```
 
-**2. Get the SDK.** The plugin runs on the packethush SDK, which is not on PyPI. Click [Get Model and SDK](https://packethush.ai/access) for a free trial (10,000 minutes, 30 days) with the wheel, the model file and a licence key:
+**2. Get the SDK.** The plugin runs on the packethush SDK, which is not on PyPI. Click [Get Model and SDK](https://packethush.ai/access) for a free trial (30,000 minutes, 30 days) with the wheel, the model file and a licence key:
 
 ```bash
 uv pip install packethush-<version>-py3-none-<platform>.whl
