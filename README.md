@@ -6,7 +6,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/livekit-plugins-packethush?color=FF4D1A)](https://pypi.org/project/livekit-plugins-packethush/) [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB)](https://pypi.org/project/livekit-plugins-packethush/) [![Tests](https://github.com/packethush-ai/livekit-plugins-packethush/actions/workflows/tests.yml/badge.svg)](https://github.com/packethush-ai/livekit-plugins-packethush/actions/workflows/tests.yml) [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/packethush-ai/livekit-plugins-packethush/blob/main/LICENSE)
 
-**[Hear it](https://packethush.ai/hear)** · **[Try it yourself](https://try.packethush.ai/)** · [Benchmarks](https://packethush.ai/benchmarks) · [Get Model and SDK](https://packethush.ai/access)
+**[Hear it](https://packethush.ai/hear)** · **[Try it yourself](https://packethush.ai/#try)** · [Benchmarks](https://packethush.ai/benchmarks) · [Get Model and SDK](https://packethush.ai/access)
 
 </div>
 
